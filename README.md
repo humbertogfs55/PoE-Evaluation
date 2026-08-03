@@ -147,7 +147,7 @@ graph TB
 ### 1. Clone o Repositório
 
 ```bash
-git clone https://github.com/tcc-inatel-2025/PoE-Evaluation.git
+git clone https://github.com/humbertogfs55/PoE-Evaluation.git
 cd PoE-Evaluation
 ```
 
@@ -540,6 +540,16 @@ Este projeto utiliza:
 - [Caroliny A. Teixeira](https://github.com/carolinyat)
 
 
+---
+
+## Project History
+
+Originally developed as a Software Engineering final project (TCC) at Inatel (2025) by Humberto Gomes Fernandes Santos, Iza Lopes Ribeiro, and Caroliny A. Teixeira.
+
+This repository continues the original research independently as part of further work in Large Language Model evaluation and intelligent systems. All original contributors are credited in [AUTHORS.md](AUTHORS.md).
+
+---
+
 <a name="citacao-academica"></a>
 ## ❇️ Citação Acadêmica
 
@@ -551,7 +561,7 @@ Se você usar este framework em sua pesquisa, por favor cite:
   title = {PoE-Evaluation: Product of Experts Framework for LLM Code Evaluation},
   year = {2025},
   publisher = {GitHub},
-  url = {https://github.com/tcc-inatel-2025/PoE-Evaluation},
+  url = {https://github.com/humbertogfs55/PoE-Evaluation},
   version = {1.0.0}
 }
 ```
